@@ -6,25 +6,25 @@ cask "git-credential-gh-kms" do
     end
   end
 
-  version "1.0.1"
+  version "1.0.2"
 
   on_macos do
     on_arm do
-      sha256 "603faa6bbc9f76ae47d1c12cbbf2af76189e139e6965fc79521e0813ee462de0"
+      sha256 "b58b024fccbc2e3beca9b09826be97b6a65b8696c33b3f99e3c108f69809e872"
       url "https://github.com/chinmina/git-credential-gh-kms/releases/download/v#{version}/git-credential-gh-kms_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "213debe6f8b6b3eb8a129e96bbe62c790cdca0dac2af2b169ca377372fb49019"
+      sha256 "de61ab5cb5fbaa9c348420245fbcbc742f39dd908b20ced9d447dccc259e9e98"
       url "https://github.com/chinmina/git-credential-gh-kms/releases/download/v#{version}/git-credential-gh-kms_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ad9a449e3e0f7db99a84807f1eaa476076d3718c816dc8e0629c47cbb5453299"
+      sha256 "55b355daaefb019fdf9d31a3d16faa33ecd7bded1a565938ea5209f3cdb8e25e"
       url "https://github.com/chinmina/git-credential-gh-kms/releases/download/v#{version}/git-credential-gh-kms_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0b195a0d5275f1cdaf2d73dbcdb8557b5cde4155e6dffe04db4d48b8bc62d4c9"
+      sha256 "b353e2128f4e2cc4616b0aabae34770dd47f5ea9933c8fd2b9c47506166be28c"
       url "https://github.com/chinmina/git-credential-gh-kms/releases/download/v#{version}/git-credential-gh-kms_linux_amd64.tar.gz"
     end
   end
