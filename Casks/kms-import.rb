@@ -6,25 +6,25 @@ cask "kms-import" do
     end
   end
 
-  version "1.2.3"
+  version "1.2.4"
 
   on_macos do
     on_arm do
-      sha256 "88436c31210a5664e3fe9e26b799d9d0449be9ed277a268920ee1a6d345796ef"
+      sha256 "e590b1c4012ea6676926b0e50cf7808e336a3a85998ecd4cf0c1e171be15014b"
       url "https://github.com/chinmina/kms-import/releases/download/v#{version}/kms-import_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d30fa0e697e9a45a0d297d5ff120f785ce43eac8eeb755656efb4ec2c1e82f18"
+      sha256 "579e4cdcd1f9882cfbfa011c54312657b1507b367d61582c60f6a01f79ea1399"
       url "https://github.com/chinmina/kms-import/releases/download/v#{version}/kms-import_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "47b1617021322a2688d2c6c30f13c0a304582db0534acbbd03ed13d7d65c503d"
+      sha256 "446f66159c84c35468b6eb17383c18b3a76c2123e1211b06d7f5436864e1baad"
       url "https://github.com/chinmina/kms-import/releases/download/v#{version}/kms-import_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "6dc670cfbac1180049d62db7acc6509a026cb64cfd2ba5a402912a9b7863ab15"
+      sha256 "e8df76edb911b6cff2c6047eb9b60f4cfab4c895f24e8fe86fce118b6c10a483"
       url "https://github.com/chinmina/kms-import/releases/download/v#{version}/kms-import_linux_amd64.tar.gz"
     end
   end
